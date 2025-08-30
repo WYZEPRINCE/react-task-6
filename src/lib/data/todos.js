@@ -1,0 +1,15 @@
+export const todos = [
+  { id: 1, content: "Learn Next.js", completed: false, createdAt: new Date() },
+  { id: 2, content: "Build a Todo App", completed: false, createdAt: new Date() },
+  { id: 3, content: "Build a Todo App", completed: false, createdAt: new Date() },
+  { id: 4, content: "Build a Todo App", completed: false, createdAt: new Date() },
+  { id: 5, content: "Build a Todo App", completed: false, createdAt: new Date() },
+  { id: 6, content: "Build a Todo App", completed: false, createdAt: new Date() },
+  { id: 7, content: "Build a Todo App", completed: true, createdAt: new Date() },
+  { id: 8, content: "Build a Todo App", completed: true, createdAt: new Date() },
+  { id: 9, content: "Build a Todo App", completed: false, createdAt: new Date() },
+  { id: 10, content: "Build a Todo App", completed: true, createdAt: new Date() },
+  { id: 11, content: "Build a Todo App", completed: true, createdAt: new Date() },
+  { id: 12, content: "Build a Todo App", completed: false, createdAt: new Date() },
+  { id: 13, content: "Build a Todo App", completed: true, createdAt: new Date() },
+]
